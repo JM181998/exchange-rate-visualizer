@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T00:16:21+00:00",
+  "generated_at": "2026-12-21T14:02:51+00:00",
   "data_start": "1999-01-04",
-  "data_end": "2026-12-14",
+  "data_end": "2026-12-18",
   "horizon_business_days": 30,
   "test_size_business_days": 500,
   "origin_step_business_days": 5,
